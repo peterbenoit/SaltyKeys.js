@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "A JavaScript library for obfuscating and verifying API keys on CodePen.",
   "license": "MIT",
-  "author": "Peter Benoit <peter@uiguy.dev> (https://uiguy.dev)",
+  "author": "Peter Benoit (https://peterbenoit.com/)",
   "repository": {
     "type": "git",
     "url": "https://github.com/peterbenoit/SaltyKeys.js.git"
