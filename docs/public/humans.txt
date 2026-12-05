@@ -1,6 +1,6 @@
 /* TEAM */
 Developer: Peter Benoit
-Site: https://uiguy.dev
+Site: https://peterbenoit.com/
 Location: United States
 
 /* THANKS */
